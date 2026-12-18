@@ -1,0 +1,9 @@
+{
+  "name": "la-isla-taxi",
+  "version": "2.0.0",
+  "private": true,
+  "description": "La Isla Taxi | Traslados privados desde Buenos Aires",
+  "scripts": {
+    "build": "node -e \"for(const f of ['index.html','robots.txt','sitemap.xml','estilos.css','viajes.js'])require('fs').accessSync(f)\""
+  }
+}
