@@ -103,3 +103,11 @@ header .logo{white-space:nowrap}
 @media(max-width:760px){header .logo .brand-mark{width:50px;height:50px}.foot .logo .brand-mark{width:50px;height:50px}}
 
 .offer .btn:focus-visible{outline:2px solid #ffd17b;outline-offset:3px}
+
+@media (any-pointer: coarse) {
+  header .small, header nav a, #cotizar #direct, .foot .contact-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}
