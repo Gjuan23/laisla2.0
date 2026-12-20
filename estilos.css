@@ -50,3 +50,56 @@ body.c{--bg:#fff;--panel:#f4f6fa;--ink:#102341;--accent:#955800;--action:#102341
 #cotizar .fields:has(#dest[hidden])>label:nth-child(3),#cotizar .fields:has(#return[hidden])>label:nth-last-child(3){grid-column:1/-1}
 @media(max-width:900px){#cotizar .book{grid-template-columns:1fr;gap:28px;justify-items:center}#cotizar .book>div,#cotizar .card{width:min(100%,560px);margin:0 auto}}
 @media(max-width:760px){#cotizar{padding:44px 0}#cotizar .book{gap:24px}#cotizar .card{padding:20px;margin-top:0}#cotizar .fields{gap:12px}#cotizar .fields>label:nth-child(-n+4){grid-column:1/-1}}
+
+/* Superficies de las secciones posteriores al hero. */
+/* Cotizador Premium: identidad azul marino y dorado, sin alterar sus controles nativos. */
+body.c #cotizar{background:linear-gradient(115deg,#081a36 0%,#102341 58%,#183451 100%);color:#fff;padding-block:78px}
+body.c #cotizar .label{color:#ffd17b}
+body.c #cotizar .book h2{font-size:clamp(34px,4vw,52px);line-height:1.1;margin:16px 0}
+body.c #cotizar .book p{color:#d9e3ef;max-width:420px}
+body.c #cotizar #direct{color:#ffd17b;border-color:#ffd17b80;line-height:1.5}
+body.c #cotizar #direct:hover{opacity:1;border-color:#ffd17b}
+body.c #cotizar #direct:focus-visible{outline:2px solid #ffd17b;outline-offset:5px;border-radius:2px}
+body.c #cotizar .card{background:#fff;color:#102341;border:1px solid #e2e7ee;border-radius:24px;box-shadow:0 24px 64px #020d2259;padding:36px}
+#cotizar .card .fields{gap:18px 16px}
+#cotizar .card label{font-size:14px;line-height:1.4;color:#102341;font-weight:700}
+#cotizar .card input,#cotizar .card select{height:52px;margin-top:7px;background-color:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;color:#102341;font-size:16px;transition:background-color .15s,border-color .15s,box-shadow .15s}
+#cotizar .card input::placeholder{color:#59677a;opacity:1}
+#cotizar .card input:hover,#cotizar .card select:hover{border-color:#899bb1}
+#cotizar .card input:focus,#cotizar .card select:focus{background-color:#fff;border-color:#955800;box-shadow:0 0 0 3px #e8b55355;outline:none}
+#cotizar .card input[name=origen],#cotizar .card input[name=destino]{padding-left:38px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%23475d79' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 10c0 5.5-8 11-8 11S4 15.5 4 10a8 8 0 1 1 16 0Z'/%3E%3Ccircle cx='12' cy='10' r='2.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:12px center}
+#cotizar .card select[name=tipo]{padding-left:40px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='21' height='21' viewBox='0 0 24 24' fill='none' stroke='%23475d79' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 11 1.5-5h11L19 11M3 17v-4l2-2h14l2 2v4H3Zm2 0v2m14-2v2M7 14h.5m9 0h.5'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1.5 1.5L6 6L10.5 1.5' stroke='%23102341' stroke-width='1.8' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:12px center,right 14px center}
+#cotizar .card input[name=pax]{padding-left:38px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%23475d79' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='9' cy='8' r='3'/%3E%3Cpath d='M3 20v-2a6 6 0 0 1 12 0v2m1-15a3 3 0 0 1 0 6m2 3a5 5 0 0 1 3 4v2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:12px center}
+#cotizar .card #note{padding-left:38px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%23475d79' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 11a9 9 0 0 1-9 9 10 10 0 0 1-4-.9L3 21l1.8-5A9 9 0 1 1 21 11Z'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:12px center}
+#cotizar .card .btn{min-height:58px;margin-top:24px;gap:10px;align-items:center;justify-content:center;text-align:center;font-size:17px;background:linear-gradient(180deg,#ffda87,#ffce67);color:#102341;border:1px solid #edbd58;border-radius:12px;box-shadow:0 5px 12px #a36c0f26;transition:background .15s,box-shadow .15s}
+#cotizar .card .btn::before{content:'';width:23px;height:23px;flex:none;background:currentColor;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20.2 11.7a8.2 8.2 0 0 1-12 7.3L3.5 20l1.1-4.4a8.2 8.2 0 1 1 15.6-3.9Z'/%3E%3Cpath d='M8 7.5c-.7.3-.7 1.3-.3 2.2 1 2.5 3 4.5 5.6 5.5.9.4 2 .2 2.4-.5l.6-1.2-2.7-1.4-.9 1c-1.6-.7-2.8-1.9-3.4-3.3l.8-.9-1-2.1Z'/%3E%3C/svg%3E") center/contain no-repeat}
+#cotizar .card .btn:hover{opacity:1;background:#ffda87;box-shadow:0 6px 16px #a36c0f38}
+#cotizar .card .btn:focus-visible{outline:3px solid #955800;outline-offset:3px}
+@media(max-width:900px){body.c #cotizar{padding-block:60px}body.c #cotizar .book p{max-width:560px}}
+@media(max-width:760px){body.c #cotizar{padding-block:46px}body.c #cotizar .card{padding:22px;border-radius:20px}body.c #cotizar .book h2{font-size:clamp(30px,8vw,38px)}#cotizar .card .fields{gap:14px 12px}#cotizar .card label{font-size:13px}#cotizar .card input[type=date],#cotizar .card input[type=time]{padding-inline:8px}#cotizar .card .btn{font-size:16px;padding-inline:10px;margin-top:20px}}
+@media(max-width:360px){body.c #cotizar .card{padding:16px}#cotizar .card .fields{gap:12px 8px}#cotizar .card input[type=date],#cotizar .card input[type=time]{padding-inline:4px}}
+@media(prefers-reduced-motion:reduce){#cotizar .card input,#cotizar .card select,#cotizar .card .btn{transition:none}}
+body.c #nosotros{background:#fffaf3;box-shadow:0 0 0 100vmax #fffaf3;clip-path:inset(0 -100vmax)}
+body.c #nosotros .vehicles figure{background:#f1e9dc;border:1px solid #e9dfd1;border-radius:18px;box-shadow:0 10px 22px #1b345514}
+body.c #nosotros .vehicles img{box-shadow:0 5px 13px #1b34551c}
+#nosotros .vehicles figcaption{display:block;text-align:center;margin:14px 0 0;padding:0 12px 16px}
+#nosotros .vehicles figcaption small{text-align:center;margin-inline:auto}
+body.c #contacto{background:#102341;color:#f5f8fc;border-top-color:#ffffff30}
+body.c #contacto a{color:#f5f8fc}
+body.c #contacto .badge{color:#102341}
+
+.vehicles .particular{align-self:start;overflow:hidden}
+.vehicles .particular img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;object-position:center;box-shadow:none}
+
+.vehicles{min-width:0;grid-template-columns:repeat(2,minmax(0,1fr))}
+.vehicles figure{min-width:0}
+@media(max-width:480px){.vehicles{grid-template-columns:minmax(0,1fr)}.vehicles figcaption{display:block}.vehicles figcaption small{display:block;margin-top:3px}}
+
+.logo .brand-mark{display:block;width:62px;height:62px;object-fit:contain;flex:none}
+header .logo{white-space:nowrap}
+.foot .logo .brand-mark{width:58px;height:58px;opacity:.78;border-radius:8px}
+.foot .contact-link{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.foot .contact-link svg{width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:760px){header .logo .brand-mark{width:50px;height:50px}.foot .logo .brand-mark{width:50px;height:50px}}
+
+.offer .btn:focus-visible{outline:2px solid #ffd17b;outline-offset:3px}

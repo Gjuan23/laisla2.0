@@ -1,0 +1,6 @@
+/dist/
+/.local-release/
+/.vercel/
+/DOCUMENTO_MAESTRO.md
+/auditoria.html
+/auditoria.json

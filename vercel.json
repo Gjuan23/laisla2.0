@@ -1,4 +1,5 @@
 {
   "cleanUrls": true,
-  "outputDirectory": "."
+  "buildCommand": "node build.cjs",
+  "outputDirectory": "dist"
 }
